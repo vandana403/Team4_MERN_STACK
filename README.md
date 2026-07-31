@@ -24,6 +24,6 @@ A full-stack Book Store web application built using the MERN Stack (MongoDB, Exp
 - Express.js
 
 ### Database
-- MongoDB
+- 
 
 ## 📂 Project Structure
